@@ -11,26 +11,26 @@ requires-python = ">=3.12"
 
 # Keep in sync with services/*/requirements.txt, which the Dockerfiles use.
 dependencies = [
-    "fastapi==0.141.1",
-    "uvicorn[standard]==0.52.4",
-    "google-cloud-pubsub==2.40.0",
-    "google-cloud-bigquery==3.45.0",
+    "fastapi==0.165.0",
+    "uvicorn[standard]==0.55.0",
+    "google-cloud-pubsub==2.44.0",
+    "google-cloud-bigquery==3.47.0",
     "jinja2==3.1.6",
-    "openai==3.8.0",
-    "pydantic==2.13.5",
+    "openai==3.61.0",
+    "pydantic==2.14.4",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest==9.1.1",
-    "httpx==0.28.1",
-    "python-dotenv==1.2.3",
-    "duckdb==1.4.4",
+    "pytest==9.2.0",
+    "httpx==0.29.0",
+    "python-dotenv==1.2.4",
+    "duckdb==2.0.1",
     # duckdb needs it to hand a TIMESTAMPTZ back to Python.
-    "pytz==2025.2",
-    "matplotlib==3.11.0",
-    "ruff==0.15.4",
-    "mypy==1.19.1",
+    "pytz==2026.6",
+    "matplotlib==3.11.2",
+    "ruff==0.17.6",
+    "mypy==2.4.1",
 ]
 
 [tool.setuptools]
